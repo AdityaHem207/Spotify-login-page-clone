@@ -1,4 +1,4 @@
-#Spotify Login Page – UI Clone
+Spotify Login Page – UI Clone
 
 A beginner frontend development project recreating the visual interface of Spotify's login page using HTML and CSS.
 
@@ -20,6 +20,6 @@ Project Purpose
 
 This project was created to practice HTML structure, CSS styling, and frontend user interface development.
 
-#Note ~
+Note ~
 
 This is a static frontend project. Login authentication and interactive functionality are not implemented.
