@@ -1,0 +1,21 @@
+
+span {
+    text-decoration: underline;
+}
+
+span:hover {
+    cursor: pointer;
+}
+
+.copyrights-info{
+    color: rgb(141, 141, 141);
+}
+
+.copyrights {
+    width: 330px;
+    height: 250px;
+    margin-top: 215px;
+    font-family: "Figtree", sans-serif;
+    font-size: 11.5px;
+    text-align: center;
+}

@@ -1,0 +1,65 @@
+.lower-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 330px;
+}
+
+.button-flex {
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+}
+
+.via-login {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(16, 15, 15);
+    border: 1px solid rgb(118, 117, 117);
+    border-radius: 25px;
+    width: 325px;
+    height: 48px;
+    padding: 8px 24px 8px 54px;
+}
+
+.via-login:hover {
+    border-color: white;
+    cursor: pointer;
+}
+
+.button-container {
+    position: relative;
+}
+
+.via-logo-container {
+    position: absolute;
+    bottom: 10px;
+    left: 24px;
+}
+
+.via-logo-info {
+    margin: 0;
+    font-size: 16px;
+}
+
+.via-logo {
+    width: 20px;
+}
+
+.sign-up {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 330px;
+    height: 35px;
+    padding: 8px 24px 8px 24px;
+}
+
+.sign-up:hover {
+    cursor: pointer;
+}
